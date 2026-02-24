@@ -1,0 +1,1 @@
+Octopuses have three hearts and blue blood. Two hearts pump blood to the gills, while the third pumps it to the rest of the body. The blood contains copper-based hemocyanin, which is more efficient than hemoglobin in cold, low-oxygen environments.
